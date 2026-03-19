@@ -1,0 +1,76 @@
+﻿:root {
+  --bg: #f6f5f2;
+  --text: #222222;
+  --muted: #666666;
+  --accent: #0b6e4f;
+  --accent-strong: #094f39;
+  --border: #d8d8d8;
+}
+
+body {
+  margin: 0;
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.container {
+  width: 280px;
+  padding: 16px;
+}
+
+h1 {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+.checkbox {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+button {
+  width: 100%;
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 10px 12px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #9bb7ae;
+  cursor: not-allowed;
+}
+
+.status {
+  margin-top: 10px;
+  font-size: 12px;
+  min-height: 16px;
+}
+
+.links {
+  margin-top: 8px;
+  font-size: 12px;
+}
+
+.links a {
+  color: var(--accent-strong);
+  text-decoration: none;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}

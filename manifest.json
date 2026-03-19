@@ -1,0 +1,27 @@
+﻿{
+  "manifest_version": 3,
+  "name": "Webpage to Markdown -> GitHub",
+  "version": "1.0.0",
+  "description": "Save the current webpage as Markdown and push to GitHub.",
+  "permissions": ["activeTab", "storage"],
+  "host_permissions": [
+    "https://api.github.com/*",
+    "http://*/*",
+    "https://*/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Save as Markdown"
+  },
+  "options_page": "options.html",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["lib/Readability.js", "lib/turndown.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

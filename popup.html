@@ -1,0 +1,29 @@
+﻿<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Save Page</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Save Page</h1>
+      <div id="repoInfo" class="muted"></div>
+
+      <label class="checkbox">
+        <input type="checkbox" id="downloadImages" />
+        Download images (optional)
+      </label>
+
+      <button id="saveBtn">Save to GitHub</button>
+      <div id="status" class="status"></div>
+
+      <div class="links">
+        <a id="openOptions" href="#">Configure GitHub</a>
+      </div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
